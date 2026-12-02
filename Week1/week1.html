@@ -1,48 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewpoint"
-           content="width=device-width, initial-scale=1" />
-           <title>Campus Notice</title>
-   <link rel=“stylesheet” href=“style.css” />
-</head>
-<body style="background-color:green"> 
-    <header text-align:center;>Don Mariano Marcos Memorial State University</header>
-    <nav> <a href="notice.html">home</a> </nav>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Notices</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="page-header">
+      <span class="badge">University Bulletin</span>
+      <h1>Campus Notices</h1>
+      <p class="subtitle">Official announcements, schedules, and student advisories</p>
+    </header>
 
-    <main style="background-color:pink">
+    <main>
+      <section class="featured-banner">
+        <h2>Library hours extended</h2>
+        <img src="images/library.jpg" alt="Students studying at long tables in the library" width="600" height="400">
+        <p>See the <a href="notices/library.html">full library notice</a> or visit
+           <a href="https://www.dmmmsu.edu.ph" target="_blank" rel="noopener">the university website</a>.</p>
 
-   <div style="background-color:Green">DMMMSU</div>
-   <h2 style="background-color:dodgerBlue">Campus Notice</h2>
-   
-   
+        <ul>
+          <li>Bring your student ID</li>
+          <li>Arrive 15 minutes early</li>
+        </ul>
+      </section>
+
+      <table>
+        <caption>Enrolment schedule</caption>
+        <thead>
+          <tr><th scope="col">Year level</th><th scope="col">Date</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1st year</td><td>12 January</td></tr>
+          <tr><td>2nd year</td><td>13 January</td></tr>
+        </tbody>
+      </table>
+
+      <article class="notice">
+        <h2>Library hours extended</h2>
+        <p>The library stays open until 9 PM during midterm week.</p>
+      </article>
+
+      <div class="notice">
+        <h3>Enrolment opens</h3>
+        <img src="enrol.png" alt="Enrolment announcement banner">
+        <p>Click <a href="enrol.html">here</a> to read more.<br>
+        <b>Posted by</b> Registrar</p>
+        <input type="text" placeholder="Your email for updates">
+      </div>
     </main>
-    <div style="background-color:pink">Favorite Food</div>
-    <ul>
-        <li>Adobo</li>
-        <li>Sinigang</li>
-        <li>Paksiw</li>
-    </ul>
-    <ol>
-        <li>Adobo</li>
-        <li>Sinigang</li>
-        <li>Paksiw</li>
-    </ol>
-
-   <img src="/Users/mac11/Downloads/images (1).jpeg">
-
-   <form action="/api/notices" method="post">
-     <label for="title">Title</label>
-     <input id="title" name="title"
-            type="text" required />
-
-      <label for="msg">Message</label>  
-      <textarea id="msg" name="message"></textarea>  
-
-      <button class="btn">Post Notice</button>
-   </form>
-
-   <footer>College of Computer Science</footer>
-</body>
+  </body>
 </html>
