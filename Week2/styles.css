@@ -1,10 +1,8 @@
-/* =========================================
-   Variables & Theme Palette
-   ========================================= */
+
 :root {
-  --primary: #14532d;         /* Rich forest green */
+  --primary: #14532d;         
   --primary-light: #166534;
-  --accent: #eab308;          /* Academic gold */
+  --accent: #eab308;          
   --accent-soft: #fef9c3;
   --bg-page: #f1f5f9;
   --bg-card: #ffffff;
