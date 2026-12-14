@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap');
+
+
+:root {
+  --board: #14503f;
+  --board-ink: #f4fbf7;
+  --bg: #e9efec;
+  --paper: #ffffff;
+  --ink: #17241f;
+  --muted: #52645d;
+  --line: #c9d6d0;
+  --pin: #f2b01e;
+  --link: #14503f;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --board: #0e3a2e;
+    --bg: #101815;
+    --paper: #19241f;
+    --ink: #e6efeb;
+    --muted: #a2b5ad;
+    --line: #2f4139;
+    --link: #8fd9bd;
+    color-scheme: dark;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 1.0625rem/1.6 'Source Sans 3', system-ui, sans-serif;
+}
+h1, h2, caption { font-family: 'Bricolage Grotesque', system-ui, sans-serif; line-height: 1.15; }
+
+header { background: var(--board); color: var(--board-ink); padding: 3.5rem 1.25rem 2.5rem; }
+header h1 {
+  max-width: 60rem;
+  margin: 0 auto;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+nav { position: sticky; top: 0; z-index: 5; background: var(--board); border-bottom: 4px solid var(--pin); }
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem;
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: .5rem 1rem;
+  list-style: none;
+}
+nav a {
+  display: block;
+  padding: .4rem .8rem;
+  border-radius: 6px;
+  color: var(--board-ink);
+  font-weight: 600;
+  text-decoration: none;
+}
+nav a:hover, nav a[aria-current="true"] { background: rgb(255 255 255 / .16); }
+
+main { max-width: 60rem; margin: 0 auto; padding: 2rem 1.25rem; }
+section { margin-bottom: 3.5rem; }
+section > h2 { font-size: 1.75rem; margin: 0 0 1rem; }
+
+.search { width: 100%; margin-bottom: 1.75rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.75rem; }
+.notice {
+  position: relative;
+  background: var(--paper);
+  padding: 1.75rem 1.25rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  box-shadow: 0 8px 18px -12px rgb(0 0 0 / .45);
+  overflow-wrap: anywhere;
+}
+.notice::before {
+  content: "";
+  position: absolute;
+  top: -.55rem;
+  left: calc(50% - .55rem);
+  width: 1.1rem;
+  height: 1.1rem;
+  border-radius: 50%;
+  background: var(--pin);
+  box-shadow: 0 3px 4px rgb(0 0 0 / .3);
+}
+.notice h2 { margin: 0 0 .5rem; font-size: 1.3rem; }
+.notice p { margin: .5rem 0; white-space: pre-line; }
+.notice .meta { color: var(--muted); font-size: .95rem; white-space: normal; }
+.tag {
+  display: inline-block;
+  padding: 0 .55rem;
+  border-radius: 4px;
+  background: var(--pin);
+  color: #2b1f00;
+  font-weight: 600;
+}
+.empty { color: var(--muted); }
+
+.table-wrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--paper); }
+caption { text-align: left; font-size: 1.75rem; font-weight: 800; padding-bottom: 1rem; }
+#deadlines > h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+th, td { text-align: left; padding: .85rem 1rem; border-bottom: 1px solid var(--line); }
+th { background: var(--board); color: var(--board-ink); }
+.days { display: block; color: var(--muted); font-size: .9rem; }
+
+form {
+  max-width: 34rem;
+  background: var(--paper);
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+form p { margin: 0 0 1rem; }
+label { font-weight: 600; }
+input, select, textarea {
+  width: 100%;
+  padding: .65rem .75rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--muted);
+  border-radius: 6px;
+}
+textarea { resize: vertical; }
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: .7rem 1.4rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--pin);
+  color: #2b1f00;
+  cursor: pointer;
+}
+button:hover { filter: brightness(1.08); }
+:focus-visible { outline: 3px solid var(--pin); outline-offset: 2px; }
+.status { min-height: 1.6em; color: var(--link); font-weight: 600; }
+
+footer { text-align: center; padding: 1.5rem; color: var(--muted); border-top: 1px solid var(--line); }
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
