@@ -1,4 +1,4 @@
-:root { --blue: #1b6b3a; --bg: #f3f7fa; --card: #fff; --ink: #1d2935; --line: #d8e1ea; --tag: #dff1e5; }
+:root { --blue: #0b2a5b; --bg: #f3f7fa; --card: #fff; --ink: #1d2935; --line: #d8e1ea; --tag: #e0e9f8; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 1rem/1.5 "Segoe UI", system-ui, sans-serif; }
